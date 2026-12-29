@@ -26,3 +26,5 @@ El código de estos proyectos es privado. Puedo mostrarlo en una entrevista con 
 - Practicante de soporte técnico en UNAERP, Brasil (febrero a junio de 2025).
 
 Hablo español y portugués.
+
+**Contacto:** apvgm21@gmail.com
